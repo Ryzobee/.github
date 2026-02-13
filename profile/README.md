@@ -57,7 +57,6 @@ Below are the core resource libraries we maintain for different development plat
 | Library Name | Repository Link | Description |
 | :--- | :--- | :--- |
 | **Ryzobee_arduino_esp32** | [`Ryzobee/Ryzobee_arduino_esp32`](https://github.com/Ryzobee/Ryzobee_arduino_esp32) | Board support package that enables RootMaker in Arduino IDE. |
-| **rootmaker_arduino** | [`Ryzobee/rootmaker_arduino`](https://github.com/Ryzobee/rootmaker_arduino) | Arduino core library for RootMaker. |
 
 ### Tools and Resources
 

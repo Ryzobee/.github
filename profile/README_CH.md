@@ -57,7 +57,6 @@ RYZO 生态系统包含主控制器 **RootMaker** 和丰富的扩展功能模块
 | 库名称 | 仓库链接 | 描述 |
 | :--- | :--- | :--- |
 | **Ryzobee_arduino_esp32** | [`Ryzobee/Ryzobee_arduino_esp32`](https://github.com/Ryzobee/Ryzobee_arduino_esp32) | 使 RootMaker 在 Arduino IDE 中可用的开发板支持包。 |
-| **rootmaker_arduino** | [`Ryzobee/rootmaker_arduino`](https://github.com/Ryzobee/rootmaker_arduino) | RootMaker 的 Arduino 核心库。 |
 
 ### 工具与资源
 
